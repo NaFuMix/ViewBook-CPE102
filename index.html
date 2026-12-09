@@ -1,0 +1,344 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PAWBO-X | CPE102</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css"></head><body>
+<nav class="mastbar" aria-label="เมนูหลัก"><a class="brand" href="#model">PAWBO<span>—X</span></a><div><a href="#model">โมเดล 3D</a><a href="#map">Mission</a><a href="#roster">ทีม A10</a></div></nav>
+<main><section id="model" class="showroom" aria-label="โมเดล PAWBO-X">
+<div class="ident"><small>CPE102 / KMUTT</small><h1>PAWBO<span>–X</span></h1><p>หุ่นยนต์แมงมุมสี่ขา · ทีม A10</p></div>
+<canvas id="bot" tabindex="0" aria-label="โมเดลสามมิติ ลากหรือใช้ปุ่มลูกศรเพื่อหมุน"></canvas>
+<div class="controls"><span id="hint">ลากเพื่อหมุนโมเดล</span><button id="spin">คืนมุมมอง</button><a href="#map">เปิด Mission ↗</a></div>
+</section><section class="sec map" id="map">
+ <div class="wrap">
+  <div class="maphead"><h2>MISSION <span>MAP</span></h2><p>เลือกภารกิจเพื่ออ่านบันทึกของแต่ละสัปดาห์</p></div>
+  <nav class="grid" aria-label="Mission map">
+   <a class="tile" href="#m01" data-theme="1"><s>A1</s><em>01</em><b>What Engineers Do?</b><small>6 ส.ค.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m02" data-theme="2"><s>A2</s><em>02</em><b>Working Foundation</b><small>13 ส.ค.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m03" data-theme="3"><s>A3</s><em>03</em><b>Computer Aided Design</b><small>20 ส.ค.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m04" data-theme="4"><s>A4</s><em>04</em><b>Basic Embedded Systems</b><small>27 ส.ค.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m05" data-theme="5"><s>B1</s><em>05</em><b>Intelligent Systems</b><small>3 ก.ย.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m06" data-theme="6"><s>B2</s><em>06</em><b>Natural Language Processing</b><small>10 ก.ย.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m07" data-theme="7"><s>B3</s><em>07</em><b>Programming Concept</b><small>24 ก.ย.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m08" data-theme="8"><s>B4</s><em>08</em><b>The First Project Competition</b><small>1 ต.ค.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m09" data-theme="9"><s>C1</s><em>09</em><b>Midterm Exams</b><small>8 ต.ค.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m10" data-theme="10"><s>C2</s><em>10</em><b>Game</b><small>29 ต.ค.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m11" data-theme="11"><s>C3</s><em>11</em><b>Network Security</b><small>5 พ.ย.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m12" data-theme="12"><s>C4</s><em>12</em><b>Operating Systems</b><small>12 พ.ย.</small><i>COMPLETE 100%</i></a>
+   <a class="tile" href="#m13" data-theme="13"><s>D1</s><em>13</em><b>Project Progress Presentations</b><small>19 พ.ย.</small><i>COMPLETE 100%</i></a>
+   <a class="tile sb" href="#m14" data-theme="14"><s>D2</s><em>14</em><b>Game Day</b><small>23 พ.ย.</small><i>STANDBY</i></a>
+   <a class="tile sb" href="#m15" data-theme="15"><s>D3</s><em>15</em><b>Final Exam</b><small>11 ธ.ค.</small><i>STANDBY</i></a>
+   <a class="tile sb" href="#m16" data-theme="16"><s>D4</s><em>16</em><b>Final Project Presentations</b><small>14 ธ.ค.</small><i>STANDBY</i></a>
+  </nav>
+  <div class="legend"><span>COMPLETE · จบแล้ว</span><span class="o">STANDBY · ยังไม่ถึง</span></div>
+ </div>
+</section>
+
+
+
+<!-- MISSION 01 -->
+<section class="sec m1" id="m01">
+ <label class="ph" data-c="MISSION 01 · ภาพพื้นหลังเต็มหน้า"></label>
+ <div class="wrap">
+  <div class="mh"><p class="mdate">6 ส.ค. 2569</p><h2 class="mno">MISSION <span>01</span></h2><p class="mtitle">What Engineers Do?</p></div>
+  <div class="hud">
+   <div class="hudt"><span>BRIEFING LOG</span><span>CPE102 · 06/08/69</span></div>
+   <div class="body">
+    <p>สิ่งที่เรียนวันนี้ ได้เริ่มรู้จักกับรายวิชาและอาจารย์ผู้สอน รวมถึงกิจกรรมต่างๆในแต่ละสัปดาห์ รวมถึงการได้พูดคุยกับเพื่อนใหม่บางคนที่ยังไม่เคยคุย จากการแบ่งกลุ่ม first project โดยวิธีการแบ่งกลุ่ม แบ่งจากการใส่หมวกเลือกสีบ้าน ซึ่งสีที่ได้คือสีแดง ก็เลยได้อยู่กลุ่มเดียวกับเพื่อนสีแดงด้วยกัน มีแจกเสื้อตามสีที่ได้ ซึ่งการแต่งกายมีสองแบบ คือ ชุดนักศึกษา และเสื้อจากที่แจก จากนั้นเปลี่ยนที่นั่งตามสีที่ได้ แล้วเริ่มเรียน</p>
+    <p>โดยเนื้อหาที่เรียนจะเกี่ยวกับการแนะนำในด้านของวิศวะ ว่าวิศวะคืออะไร ทำอะไรบ้าง และมีบทบาทอย่างไร โดยการดูคลิป และร่วมตอบคำถามภายในห้อง คลิปละ 10 คำถาม ซึ่งแต่ละคลิปจะแตกต่างกันไป โดยประกอบไปด้วย วิศวะมีหน้าที่ทำอะไร การแก้ปัญหาของวิศวะ ความผิดพลาดที่นำมาซึ่งการเรียนรู้ บทบาทหน้าที่ของแต่ละสายงานวิศวะ เช่น วิศวกรรมเครื่องกล วิศวกรรมไฟฟ้า วิศวกรรมคอมพิวเตอร์ รวมถึงการเสนอแนวคิดนวัตกรรมแก้ปัญหา ว่าจะแก้ปัญหาอย่างไร จากปัญหาที่เกิดขึ้น</p>
+    <p>และช่วงท้ายคาบ มีการทำกิจกรรม ที่จะได้แลกเปลี่ยนความรู้รวมถึงสืบหาข้อมูล โดยการตอบคำถามจากใบงานที่ได้ ประกอบไปด้วยความเร็วของรถบนทางด่วน สถานที่ที่บุคคลในรูปอยู่ ซึ่งได้ร่วมกันพูดคุยวางแผนและหาข้อมูลร่วมกับเพื่อนภายในกลุ่มเดียวกัน และนำเสนอหน้าห้องเรียนให้อาจารย์ฟัง</p>
+   </div>
+   <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+  </div>
+ </div>
+</section>
+
+<!-- MISSION 02 -->
+<section class="sec m2" id="m02">
+ <div class="wrap">
+  <div class="g">
+   <div class="l">
+    <div class="mh"><p class="mdate">13 ส.ค. 2569</p><h2 class="mno">MISSION <span>02</span></h2><p class="mtitle">Working Foundation</p></div>
+    <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+    <label class="ph" data-c="MISSION 02 · A"></label>
+   </div>
+   <div>
+    <div class="log body">
+     <div><span class="tag">AI IN CAREERS</span><p>สิ่งที่เรียนวันนี้เกี่ยวกับบริษัทสายงานคอมพิวเตอร์ มีผังการใช้ AI ในแต่ละสายงาน พูดคุยเกี่ยวกับการเติบโตของ AI ทักษะต่างๆในการทำงาน</p></div>
+     <div><span class="tag">GROUP · 10 + 15 MIN</span><p>มีกิจกรรมกลุ่ม 10 นาที คุยกันทำสไลด์และพรีเซ้นเกี่ยวกับปัญหาที่ได้ เรื่องเฟรชชี่หาห้องเรียนในมหาวิทยาลัย และมีกิจกรรมกลุ่ม 15 นาที คือทำจากโจทย์ข้อที่แล้วในเงื่อนไขที่มากขึ้น ละเอียดยิ่งขึ้น เข้าใกล้ในด้านของการทำงานมากขึ้น</p></div>
+     <div><span class="tag">DISC · 20 + 5 MIN</span><p>และได้เรียนรู้เกี่ยวกับ disc เพื่อเรียนรู้เกี่ยวกับพฤติกรรม ลักษณะนิสัย แนวคิด ลักษณะการทำงานของแต่ละบุคคล รวมถึงการทำงานร่วมกันของแต่ละลักษณะนิสัย และการทำงานกลุ่มร่วมกันงานที่ 3 คือการทำสไลด์และนำเสนอเกี่ยวกับ disc คืออะไร โดยมีเวลาทำสไลด์และเตรียมตัว 20 นาที และนำเสนอ 5 นาที รวมถึงมีการประเมินการนำเสนอในตอนท้าย</p></div>
+    </div>
+    <p class="key">โดยใจความหลักในการเรียนวันนี้คือการเรียนรู้ที่จะทำงานร่วมกับผู้อื่น การพูดคุย วางแผนงาน</p>
+    <div class="w"><label class="ph" data-c="MISSION 02 · B"></label></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- MISSION 03 -->
+<section class="sec lt m3" id="m03">
+ <div class="wrap">
+  <div class="mh"><p class="mdate">20 ส.ค. 2569</p><h2 class="mno">MISSION <span>03</span></h2><p class="mtitle">Computer Aided Design</p></div>
+  <div class="g">
+   <div>
+    <div class="body">
+     <p>สิ่งที่เรียนวันนี้เกี่ยวกับการดรออิ้ง การมองรูป โดยช่วงต้นคาบเริ่มจากการลองมองและเขียน top view, front view, right side view และ isometric บนกระดาษ</p>
+     <p>จากนั้นได้ลงมือทำในโปรแกรม onshape ได้ลองใช้โปรแกรม สร้าง 3d โดยเริ่มจากพื้นฐาน การสร้างรูปทรง การใช้ function ต่างๆ ในโปรแกรม เพื่อออกแบบเครื่องมือ หรือส่วนประกอบต่างๆ และได้ลองออกแบบป้ายชื่อของตัวเอง โดยใช้ความรู้ที่เรียนมาในคาบ</p>
+     <p>จากนั้นช่วงท้ายคาบได้ไปเรียนรู้เกี่ยวกับ 3d print laser กฎการเข้าใช้งาน ประโยชน์และวิธีใช้งาน ที่ inno-x</p>
+    </div>
+    <div class="sync" data-theme="17"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+   </div>
+   <div>
+    <div class="sheet">
+     <div class="view"><label class="ph" data-c="TOP VIEW"></label><span class="vl">TOP VIEW</span></div>
+     <div class="view"><label class="ph" data-c="ISOMETRIC"></label><span class="vl">ISOMETRIC</span></div>
+     <div class="view"><label class="ph" data-c="FRONT VIEW"></label><span class="vl">FRONT VIEW</span></div>
+     <div class="view"><label class="ph" data-c="RIGHT SIDE VIEW"></label><span class="vl">RIGHT SIDE VIEW</span></div>
+    </div>
+    <div class="tblock"><div><small>DWG NO.</small>CPE102-03</div><div><small>DATE</small>20/08/2569</div><div><small>SCALE</small>1 : 1</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- MISSION 04 -->
+<section class="sec m4" id="m04">
+ <div class="wrap">
+  <div class="mh"><p class="mdate">27 ส.ค. 2569</p><h2 class="mno">MISSION <span>04</span></h2><p class="mtitle">Basic Embedded Systems</p></div>
+  <div class="row body">
+   <div class="comp" data-r="R1 · CIRCUITS"><p>สิ่งที่เรียนวันนี้ได้เรียนเกี่ยวกับ การต่อวงจรต่างๆ เช่น วงจรไฟกระพริบ วงจรที่กระแสไฟไม่เท่ากัน</p></div>
+   <div class="comp" data-r="R2 · ARDUINO"><p>และเรียนเกี่ยวกับ Arduino การต่อ port การรันโค้ดควบคุมหุ่นยนต์</p></div>
+   <div class="comp wide" data-r="R3 · ROBOT TASKS"><p>และได้ฝึกทำโจทย์ คือ 1.เดินอัตโนมัติ 1 เมตร 2.เลี้ยวซ้าย 90 องศา และ 3.หมุนเป็นวงกลม 30 องศา โดยมีการคำนวณเรื่องของระยะทาง องศาการหมุน โดยการลองแก้โค้ดและเขียนโค้ดควบคุมหุ่นยนต์</p></div>
+  </div>
+  <div class="chips">
+   <div class="chip"><label class="ph" data-c="TASK 1 · เดินอัตโนมัติ 1 เมตร"></label></div>
+   <div class="chip"><label class="ph" data-c="TASK 2 · เลี้ยวซ้าย 90 องศา"></label></div>
+   <div class="chip"><label class="ph" data-c="TASK 3 · หมุนเป็นวงกลม"></label></div>
+  </div>
+  <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+ </div>
+</section>
+
+
+<!-- MISSION 05 -->
+<section class="sec m5" id="m05">
+ <div class="wrap">
+  <div class="g">
+   <div>
+    <div class="mh"><p class="mdate">3 ก.ย. 2569</p><h2 class="mno">MISSION <span>05</span></h2><p class="mtitle">Intelligent Systems</p></div>
+    <div class="body"><p>สิ่งที่ได้เรียนรู้ ได้เรียนรู้เกี่ยวกับ AI การเทรนรูปภาพ ตามสิ่งของ ท่าทาง ลักษณะ และสีสัน โดยในคลาสเรียนมีการให้ทำ 1.แยกสิ่งของ 2.แยกท่าทาง 3.แยกสีสัน และ 4.แยกลักษณะนิ้วมือตามตัวเลข</p></div>
+    <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+   </div>
+   <div class="net">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g stroke="#FACC15" stroke-opacity=".5" stroke-width="1.2" vector-effect="non-scaling-stroke" fill="none"><path vector-effect="non-scaling-stroke" d="M22 28L77 24M22 28L30 74M22 28L78 72M77 24L30 74M77 24L78 72M30 74L78 72"/></g><g fill="#FACC15"><circle cx="50" cy="26" r="1.1"/><circle cx="26" cy="51" r="1.1"/><circle cx="50" cy="51" r="1.4"/><circle cx="77" cy="48" r="1.1"/><circle cx="54" cy="73" r="1.1"/></g></svg>
+    <div class="fr hx a"><label class="ph" data-c="1 · แยกสิ่งของ"></label></div>
+    <div class="fr hx b"><label class="ph" data-c="2 · แยกท่าทาง"></label></div>
+    <div class="fr hx c"><label class="ph" data-c="3 · แยกสีสัน"></label></div>
+    <div class="fr hx d"><label class="ph" data-c="4 · แยกนิ้วมือตามตัวเลข"></label></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- MISSION 06 -->
+<section class="sec m6" id="m06">
+ <div class="wrap">
+  <div class="mh"><p class="mdate">10 ก.ย. 2569</p><h2 class="mno">MISSION <span>06</span></h2><p class="mtitle">Natural Language Processing</p></div>
+  <div class="g">
+   <div class="chat">
+    <div class="msg me"><span class="av">A10</span><p class="bub">สิ่งที่ได้เรียนรู้ ได้เรียนรู้เกี่ยวกับ AI ในแง่ของ model</p></div>
+    <div class="msg ai"><span class="av">AI</span><p class="bub">การสร้าง model ai การเริ่มเทรนเอง</p></div>
+    <div class="msg me"><span class="av">A10</span><p class="bub">ได้เรียนรู้การใช้ api key การใช้ langflow</p></div>
+    <div class="msg ai"><span class="av">AI</span><p class="bub typing" aria-hidden="true">● ● ●</p></div>
+   </div>
+   <div class="term">
+    <div class="tb"><i></i><i></i><i></i><span>langflow — model.train</span></div>
+    <div class="in"><label class="ph" data-c="MISSION 06 · หน้าจอ langflow"></label><p class="cmd"><em>$</em> langflow run<br><em>&gt;</em> api_key = ••••••••••</p></div>
+   </div>
+  </div>
+  <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+ </div>
+</section>
+
+<!-- MISSION 07 -->
+<section class="sec m7" id="m07">
+ <div class="wrap">
+  <div class="mh"><p class="mdate">24 ก.ย. 2569</p><h2 class="mno">MISSION <span>07</span></h2><p class="mtitle">Programming Concept</p></div>
+  <div class="ide">
+   <div class="side"><p>SKETCH</p><p class="on">sensors.ino</p><p>robot.h</p><p>notes.md</p></div>
+   <div class="edit">
+    <div class="tabs"><span class="on">sensors.ino</span><span>serial monitor</span></div>
+    <div class="code">
+     <div><span>#include &lt;Arduino.h&gt;</span></div>
+     <div><span>&nbsp;</span></div>
+     <div class="note"><span>ได้เรียนรู้เกี่ยวกับเซนเซอร์ต่าง ๆ ที่ใช้ร่วมกับ Arduino</span></div>
+     <div class="note"><span>ได้ลองฝึกทำการเชื่อมการใช้เซนเซอร์ตามโจทย์</span></div>
+     <div><span>&nbsp;</span></div>
+     <div><span>void setup() { Serial.begin(9600); }</span></div>
+     <div><span>void loop() { readSensor(); }</span></div>
+    </div>
+    <div class="mon"><label class="ph" data-c="SENSOR · A"></label><label class="ph" data-c="SENSOR · B"></label></div>
+   </div>
+  </div>
+  <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+ </div>
+</section>
+
+<!-- MISSION 08 -->
+<section class="sec lt m8" id="m08">
+ <div class="haz t"></div><div class="haz b"></div><div class="dk"></div>
+ <div class="wrap">
+  <div class="g">
+   <div>
+    <div class="mh"><p class="mdate">1 ต.ค. 2569</p><h2 class="mno">MISSION <span>08</span></h2><p class="mtitle">The First Project Competition</p></div>
+    <p class="big">แข่งโปรเจคหุ่นยนต์</p>
+    <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+   </div>
+   <div class="tilt">
+    <div class="fr"><label class="ph" data-c="MISSION 08 · A"></label></div>
+    <div class="fr"><label class="ph" data-c="MISSION 08 · B"></label></div>
+    <div class="fr"><label class="ph" data-c="MISSION 08 · C"></label></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+
+<!-- MISSION 09 -->
+<section class="sec m9" id="m09">
+ <div class="wrap">
+  <div class="top">
+   <div class="mh"><p class="mdate">8 ต.ค. 2569</p><h2 class="mno">MISSION <span>09</span></h2><p class="mtitle">Midterm Exams</p></div>
+   <div><p class="big">สอบมิดเทอม ทำชาเล้น 3 ด่าน ให้ทำหุ่นยนต์ให้ผ่านด่านที่มี</p><div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div></div>
+  </div>
+ </div>
+ <div class="lanes">
+  <div class="lane"><span class="n">01</span><h3>ด่าน 1 · STAGE</h3><label class="ph" data-c="ด่าน 1"></label></div>
+  <div class="lane"><span class="n">02</span><h3>ด่าน 2 · STAGE</h3><label class="ph" data-c="ด่าน 2"></label></div>
+  <div class="lane"><span class="n">03</span><h3>ด่าน 3 · STAGE</h3><label class="ph" data-c="ด่าน 3"></label></div>
+ </div>
+</section>
+
+<!-- MISSION 10 -->
+<section class="sec m10" id="m10">
+ <div class="wrap">
+  <div class="hd mh"><p class="mdate">29 ต.ค. 2569</p><h2 class="mno">MISSION <span>10</span></h2><p class="mtitle">Game</p></div>
+  <div class="console">
+   <div class="screen">
+    <label class="ph" data-c="MISSION 10 · หน้าจอเกม Unity"></label>
+    <div class="hudov"><div class="r"><span class="hp">HP <i></i></span><span>SCORE 000000</span></div><span class="press">PRESS START</span><div class="r"><span>LV 10</span><span>UNITY</span></div></div>
+   </div>
+  </div>
+  <div class="dlg"><p>ได้เรียนรู้เกี่ยวกับการสร้างเกม โดยใช้ unity</p></div>
+  <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+ </div>
+</section>
+
+<!-- MISSION 11 -->
+<section class="sec m11" id="m11">
+ <div class="wrap">
+  <div class="mh"><p class="mdate">5 พ.ย. 2569</p><h2 class="mno">MISSION <span>11</span></h2><p class="mtitle">Network Security</p></div>
+  <div class="g">
+   <div class="vault"><div class="tk"></div><label class="ph" data-c="MISSION 11 · ภาพกลางประตู"></label></div>
+   <div>
+    <div class="acc"><span>ACCESS LEVEL</span><i><b></b><b></b><b></b><b></b><b></b><b></b></i><span>RESTRICTED</span></div>
+    <div class="body">
+     <p>ได้เรียนรู้เกี่ยวกับความเป็นส่วนตัวและปลอดภัยต่างๆในการใช้อินเทอร์เน็ต การตั้งรหัสผ่านให้มีความปลอดภัยสูง</p>
+     <p>ความเสี่ยงและอันตรายของเว็บไซต์เถื่อน เว็บไซต์ที่ผิดกฎหมายในประเทศไทย</p>
+     <p>และได้รู้เกี่ยวกับอันดับการค้นหาเว็บไซต์และคำในประเทศไทย</p>
+     <p>รวมถึงในท้ายคาบได้ลองฝึกแฮกผ่านเว็บไซต์ Hack This Site</p>
+    </div>
+    <div class="sync" data-theme="18"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- MISSION 12 -->
+<section class="sec m12" id="m12">
+ <div class="wrap">
+  <div class="mh"><p class="mdate">12 พ.ย. 2569</p><h2 class="mno">MISSION <span>12</span></h2><p class="mtitle">Operating Systems</p></div>
+  <div class="stack">
+   <div class="win"><div class="tb"><i></i><i></i><i></i><span>scheduler — ready queue</span></div><div class="bd"><b>$</b> ps<br>PID&nbsp;&nbsp;STATE&nbsp;&nbsp;&nbsp;NAME<br>001&nbsp;&nbsp;running&nbsp;&nbsp;kernel</div></div>
+   <div class="win"><div class="tb"><i></i><i></i><i></i><span>memory — allocation map</span></div><div class="bd"><b>$</b> free<br>total&nbsp;&nbsp;used&nbsp;&nbsp;free<br>&nbsp;</div></div>
+   <div class="win"><div class="tb"><i></i><i></i><i></i><span>mission12.md</span></div><div class="bd"><p class="pend">// รอเติมบันทึก · MISSION 12</p><label class="ph" data-c="MISSION 12 · ภาพประกอบ"></label></div></div>
+  </div>
+  <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+ </div>
+</section>
+
+
+<!-- MISSION 13 -->
+<section class="sec lt m13" id="m13">
+ <div class="wrap">
+  <div class="mh"><p class="mdate">19 พ.ย. 2569</p><h2 class="mno">MISSION <span>13</span></h2><p class="mtitle">Project Progress Presentations</p></div>
+  <div class="g">
+   <div class="proj"><div class="bz"><label class="ph" data-c="MISSION 13 · ภาพหน้าจอสไลด์"></label></div></div>
+   <div>
+    <div class="slot"><h3>MISSION LOG · รอเติมบันทึก</h3><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
+    <div class="sync"><span>SYNC LEVEL</span><i></i><b>COMPLETE 100%</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- MISSION 14 -->
+<section class="sec m14" id="m14">
+ <div class="wrap">
+  <div class="g">
+   <div>
+    <div class="mh"><p class="mdate">23 พ.ย. 2569</p><h2 class="mno">MISSION <span>14</span></h2><p class="mtitle">Game Day</p></div>
+    <p class="stby">STANDBY</p>
+    <p class="note14">มิชชันนี้ยังไม่ถึง พื้นที่นี้เว้นไว้สำหรับบันทึกที่จะเติมภายหลัง</p>
+    <div class="sync sb" data-theme="19"><span>SYNC LEVEL</span><i></i><b>STANDBY</b></div>
+   </div>
+   <div class="radar"><div class="sw"></div><div class="fr"><label class="ph" data-c="GAME DAY"></label></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- MISSION 15 -->
+<section class="sec lt m15" id="m15">
+ <div class="wrap">
+  <div class="g">
+   <div>
+    <div class="mh"><p class="mdate">11 ธ.ค. 2569</p><h2 class="mno">MISSION <span>15</span></h2><p class="mtitle">Final Exam</p></div>
+    <p class="stby">STANDBY</p>
+    <p class="note14">มิชชันนี้ยังไม่ถึง พื้นที่นี้เว้นไว้สำหรับบันทึกที่จะเติมภายหลัง</p>
+    <div class="sync sb"><span>SYNC LEVEL</span><i></i><b>STANDBY</b></div>
+   </div>
+   <div class="paper">
+    <h3><span>ANSWER SHEET</span><span>CPE102</span></h3>
+    <label class="ph" data-c="MISSION 15 · ภาพประกอบ"></label>
+    <div class="omr">
+     <div><span>1</span><i></i><i></i><i></i><i></i></div>
+     <div><span>2</span><i></i><i></i><i></i><i></i></div>
+     <div><span>3</span><i></i><i></i><i></i><i></i></div>
+     <div><span>4</span><i></i><i></i><i></i><i></i></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- MISSION 16 -->
+<section class="sec m16" id="m16">
+ <div class="wrap">
+  <div class="mh"><p class="mdate">14 ธ.ค. 2569</p><h2 class="mno">MISSION <span>16</span></h2><p class="mtitle">Final Project Presentations</p></div>
+  <div class="cine"><label class="ph" data-c="FINAL STAGE · ภาพเวทีนำเสนอ"></label></div>
+  <p class="stby">STANDBY</p>
+  <p class="note14">มิชชันสุดท้ายยังไม่ถึง พื้นที่นี้เว้นไว้สำหรับบันทึกที่จะเติมภายหลัง</p>
+  <div class="sync sb"><span>SYNC LEVEL</span><i></i><b>STANDBY</b></div>
+ </div>
+</section>
+
+<!-- PILOT ROSTER -->
+<section class="sec roster" id="roster">
+ <div class="wrap">
+  <h2>PILOT <span>ROSTER</span></h2>
+  <div class="pilots">
+   <div class="pilot"><div class="cs"><span>PILOT 01</span><span>A10</span></div><div class="fr"><label class="ph" data-c="PILOT 01"></label></div><span class="nm" contenteditable="true" role="textbox" aria-label="ชื่อนักบิน 1" data-ph="ชื่อ–นามสกุล"></span><span class="sid" contenteditable="true" role="textbox" aria-label="รหัสนักศึกษา 1" data-ph="รหัสนักศึกษา"></span><div class="bar"></div></div>
+   <div class="pilot"><div class="cs"><span>PILOT 02</span><span>A10</span></div><div class="fr"><label class="ph" data-c="PILOT 02"></label></div><span class="nm" contenteditable="true" role="textbox" aria-label="ชื่อนักบิน 2" data-ph="ชื่อ–นามสกุล"></span><span class="sid" contenteditable="true" role="textbox" aria-label="รหัสนักศึกษา 2" data-ph="รหัสนักศึกษา"></span><div class="bar"></div></div>
+   <div class="pilot"><div class="cs"><span>PILOT 03</span><span>A10</span></div><div class="fr"><label class="ph" data-c="PILOT 03"></label></div><span class="nm" contenteditable="true" role="textbox" aria-label="ชื่อนักบิน 3" data-ph="ชื่อ–นามสกุล"></span><span class="sid" contenteditable="true" role="textbox" aria-label="รหัสนักศึกษา 3" data-ph="รหัสนักศึกษา"></span><div class="bar"></div></div>
+   <div class="pilot"><div class="cs"><span>PILOT 04</span><span>A10</span></div><div class="fr"><label class="ph" data-c="PILOT 04"></label></div><span class="nm" contenteditable="true" role="textbox" aria-label="ชื่อนักบิน 4" data-ph="ชื่อ–นามสกุล"></span><span class="sid" contenteditable="true" role="textbox" aria-label="รหัสนักศึกษา 4" data-ph="รหัสนักศึกษา"></span><div class="bar"></div></div>
+  </div>
+  <p class="hint">คลิกที่ชื่อและรหัสนักศึกษาเพื่อพิมพ์ได้เลย ข้อความและรูปที่ใส่จะถูกจำไว้ในเบราว์เซอร์เครื่องนี้</p>
+ </div>
+</section>
+
+</main><nav id="pager" hidden aria-label="เปลี่ยน Mission"><a id="back"></a><a href="#map">รวม Mission</a><a id="forward"></a></nav><div id="toast" hidden></div><script src="three.min.js"></script><script src="studio.js"></script><script src="robot.js"></script></body></html>
