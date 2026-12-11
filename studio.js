@@ -2,7 +2,12 @@ const screens = Array.from(document.querySelectorAll('main > section'));
 const missions = screens.filter(screen => /^m\d{2}$/.test(screen.id));
 function route() {
   const screen = screens.find(item => item.id === location.hash.slice(1)) || screens[0];
-  for (const item of screens) item.hidden = item !== screen;
+  for (const item of screens) {
+    if (item !== screen && !item.hidden) {
+      item.querySelectorAll('video').forEach(video => video.pause());
+    }
+    item.hidden = item !== screen;
+  }
   const index = missions.indexOf(screen);
   document.querySelector('#pager').hidden = index < 0;
   if (index >= 0) {

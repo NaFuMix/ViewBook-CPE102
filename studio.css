@@ -10,8 +10,8 @@ main>section:not([hidden]){animation:enter .32s ease-out}@keyframes enter{from{o
 .controls #spin{position:static;border-radius:5px;background:#24332e;color:#eff8ef}
 
 /* ภาพเอกสารและภาพฉายต้องเห็นรายละเอียดครบทุกด้าน */
-.view .ph img, .term .ph img, .m4 .chip:first-child img { object-fit: contain; }
-.view .ph, .m4 .chip:first-child .ph { background: #fff; }
+.view .ph img, .term .ph img { object-fit: contain; }
+.view .ph { background: #fff; }
 .term .ph { background: #101215; }
 .m2 .l .ph { --ar: 4/3; }
 .m10 .hudov .press { align-self: flex-end; margin-top: auto; margin-bottom: .5rem; }
@@ -64,3 +64,34 @@ main>section:not([hidden]){animation:enter .32s ease-out}@keyframes enter{from{o
 .game-mark i { font-style: normal; }
 @media (max-width: 880px) { .game-lineup { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 540px) { .game-lineup { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.m10 .dlg p { font-size: 1.05rem; }
+.m10 .dlg p + p { margin-top: .85em; }
+.m12 .server-lab {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: 2rem;
+}
+.server-lab h3 { margin: 0 0 .85em; color: var(--cyan); }
+.server-figure { margin: 0; border: 1px solid var(--ln); background: #0a1219; }
+.server-figure img { display: block; width: 100%; height: auto; }
+.server-figure figcaption { padding: .65rem 1rem; color: var(--mute); }
+.m13 .slot h3 { font-size: 1.15rem; letter-spacing: normal; }
+@media (max-width: 800px) {
+  .m12 .server-lab { grid-template-columns: 1fr; }
+}
+
+.competition-video {
+  display: block;
+  width: min(100%, 19rem);
+  height: auto;
+  margin: 1rem 0 1.5rem;
+  background: #101518;
+  border-radius: 8px;
+}
+.pilot .ph { --ar: 1/1; background: #162128; }
+.pilot .ph img { object-fit: contain; }
+.pilot .nm, .pilot .sid { padding: 0; border: 0; }
+.pilot .sid { margin: .4rem 0 0; letter-spacing: .03em; }
